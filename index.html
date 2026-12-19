@@ -3,15 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BeetPlaner – Datenschutzerklärung / Privacy Policy</title>
+<title>BeetPlaner – Datenschutzerklärung / Privacy Policy / Pravila privatnosti</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  body { overflow-wrap: anywhere; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
          line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 24px; }
   h1 { font-size: 1.6rem; } h2 { font-size: 1.25rem; margin-top: 2rem; }
   h3 { font-size: 1.05rem; margin-top: 1.4rem; }
   code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; }
   hr { border: none; border-top: 1px solid #ddd; margin: 3rem 0; }
-  .lang-nav { margin-bottom: 1.5rem; font-size: .95rem; }
+  .lang-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1.5rem; }
+  .lang-nav a { padding: .6rem .8rem; border-radius: .5rem; background: #e8f4ec; }
+  a { color: #15583b; text-underline-offset: .15em; }
+  a:focus-visible { outline: 3px solid #995900; }
+  table { table-layout: fixed; }
+  li + li { margin-top: .65rem; }
+  @media (max-width: 420px) { body { padding: 14px; } }
+  aside { background: #f0f7f3; padding: 1rem; border-left: 4px solid #15583b; }
   .muted { color: #666; font-size: .9rem; }
   table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
   th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; font-size: .95rem; }
@@ -20,82 +27,71 @@
 </head>
 <body>
 
-<p class="lang-nav"><a href="#de">Deutsch</a> &nbsp;·&nbsp; <a href="#en">English</a> &nbsp;·&nbsp; <a href="#hr">Hrvatski</a></p>
+<nav class="lang-nav"><a lang="de" href="#de">Deutsch</a><a lang="en" href="#en">English</a><a lang="hr" href="#hr">Hrvatski</a></nav>
 
 <!-- ============================ DEUTSCH ============================ -->
-<section id="de">
+<section id="de" lang="de">
 <h1>Datenschutzerklärung für BeetPlaner</h1>
-<p class="muted">Stand: 24. November 2026</p>
+<p class="muted">Stand 19. Dezember 2026</p>
+<aside>Nach dem Update auf 2.0 bleiben deine Gartenpläne und dein gespeicherter Ort erhalten. Für Wetterabfragen und Absturzberichte fragt dich die App erneut, bevor sie diese Funktionen aktiviert. Du kannst beide ausgeschaltet lassen.</aside>
 
 <h2>1. Verantwortlicher</h2>
 <p>
-gruenerdaumen<br>
+Denis Terze<br>
+Entwicklername bei Google Play · Grünerdaumen Studios<br>
 E-Mail: <a href="mailto:denis.terze@gmail.com">denis.terze@gmail.com</a>
 </p>
-<p>Diese Erklärung gilt für die Android-App <strong>BeetPlaner</strong> („die App").</p>
+<p>Diese Erklärung gilt für die Android-App <strong>BeetPlaner</strong> („die App“).</p>
 
 <h2>2. Überblick</h2>
 <p>
 BeetPlaner ist eine App zur Planung von Gartenbeeten. Deine Gartendaten werden
 <strong>lokal auf deinem Gerät</strong> gespeichert. Wir betreiben keine
-eigenen Server, verwenden keine Werbung, kein Tracking und keine Analyse-Tools zur
-Profilbildung. Wir selbst erhalten deine Gartendaten nie. Daten verlassen dein Gerät nur
-in den unten beschriebenen Fällen.
+eigenen Server. Wir schalten keine Werbung und erstellen keine Werbeprofile. Die folgenden Abschnitte erklären, wann die App Daten übermittelt.
 </p>
 
 <h2>3. Welche Daten verarbeitet werden</h2>
 
+<p>Die Angaben zu 2.0 gelten für Version 2.0.0 (Versionscode 14), auch im internen Test. In der früheren Testversion 2.0.0-test.7 sendet die Ortssuche den bisherigen Text und die App-Sprache bereits nach kurzen Tipppausen. Wetter-, Frost- und Klimaabfragen nutzen den gespeicherten Ort ohne zusätzliche Bestätigung mit auf zwei Nachkommastellen gerundeten Koordinaten. Firebase kann beim Start bereits vor deiner Entscheidung aktiv werden.</p>
+
+<p>Die Hinweise für 1.x nannten deine Einwilligung für den gewählten Standort und den Versand von Absturzberichten. Frühe Suchanfragen und die lokale Diagnose konnten der Entscheidung vorausgehen. Eine spätere Zustimmung gilt dafür nicht rückwirkend. In älteren Hinweisen wurden Kennungen als anonym bezeichnet. Sie können jedoch Ereignisse derselben Installation miteinander verknüpfen. In 1.x kannst du die Ortssuche vermeiden, den gespeicherten Ort löschen und den Versand von Absturzberichten in den Einstellungen abschalten.</p>
+
 <h3>3.1 Lokal gespeicherte Daten</h3>
-<p>
-Beete, Pflanzen, Platzierungen, Kalender-/Aufgabendaten und App-Einstellungen werden
-in einer lokalen Datenbank auf deinem Gerät gespeichert. Diese Daten werden nicht an
-uns übertragen. Bei Deinstallation der App werden sie vom Gerät gelöscht.
-</p>
-<p>
-<strong>Android-Sicherung:</strong> Wenn auf deinem Gerät die Sicherung von Android
-eingeschaltet ist, sichert Android diese Datenbank (einschließlich eines gespeicherten
-Standorts, siehe 3.2) in deinem eigenen Google-Konto oder überträgt sie beim Wechsel auf ein
-neues Gerät. Ob das geschieht, legst du in den Android-Einstellungen fest; dort kannst du
-die Sicherung auch abschalten und löschen. Wir haben keinen Zugriff auf diese Sicherung.
-</p>
+<p>Beete, Pflanzen, Aufgaben, Kalender und Einstellungen bleiben in einer Datenbank auf deinem Gerät. In 2.0 speichert die App dort auch, ob du Wetterabfragen und Absturzberichte erlaubt hast. Beide Entscheidungen kannst du unabhängig voneinander ändern.</p>
+<p><strong>Android-Sicherung</strong> · Je nach Gerät, Sicherungsdienst und Einstellungen kann Android die Datenbank einschließlich Ort und Freigaben sichern oder auf ein neues Gerät übertragen. Bei einer Wiederherstellung können damit auch frühere Einstellungen wieder gelten. Prüfe sie nach dem Gerätewechsel. Die Sicherung verwaltest du in Android. Wir haben darauf keinen Zugriff.</p>
+
+<p>Wir speichern deine Eingaben und Einstellungen lokal, damit du deinen Garten auch offline planen und nach dem Schließen der App weiterarbeiten kannst. Soweit dabei personenbezogene Daten verarbeitet werden, ist unser berechtigtes Interesse die zuverlässige Bereitstellung dieser von dir gewünschten Funktionen (Art. 6 Abs. 1 Buchst. f DSGVO). Für die freiwilligen Dienste gelten die gesonderten Entscheidungen unten.</p>
 
 <h3>3.2 Standort (optional, für Wetter, Frostwarnung und Aussaatzeiten)</h3>
 <p>
-Wenn du einen Standort festlegst, nutzt die App deinen ungefähren Standort für drei Dinge:
+Bei aktivierten Wetterabfragen nutzt die App deinen ungefähren Standort für drei Funktionen. Dazu gehören
 das aktuelle Wetter, die Frostvorhersage und die Anpassung der Aussaat- und Erntezeiten an
 das Klima deiner Region (dafür werden Temperaturwerte der vergangenen Jahre abgerufen).
 Du hast zwei Möglichkeiten:
 </p>
 <ul>
-  <li><strong>Automatisch (GPS):</strong> Mit deiner Zustimmung ermittelt die App über
+  <li><strong>Automatisch:</strong> Mit deiner Zustimmung ermittelt die App über
       die Berechtigung für den ungefähren Standort deine Koordinaten. Die Berechtigung kannst du
       jederzeit in den Systemeinstellungen widerrufen.</li>
-  <li><strong>Manuell:</strong> Du gibst einen Ortsnamen ein; dieser wird zur Ermittlung
-      der Koordinaten an Open-Meteo gesendet (siehe 4.1).</li>
+  <li><strong>Manuell</strong> · Gib bitte nur einen Ortsnamen ein. Der Suchtext und die Sprache sind Teil der Anfrageadresse (URL). In Version 2.0 sendet BeetPlaner den eingegebenen Suchtext und die App-Sprache erst an Open-Meteo, wenn du nach „Suchen“ oder der Suchtaste der Tastatur mit „Einmal suchen“ zustimmst. Die Versionen 1.0.0 und 1.0.2 senden den bisherigen Text und die App-Sprache bereits bei kurzen Tipppausen. Open-Meteo sucht damit nach passenden Orten. Die Anfrage wird auch dann übertragen, wenn du anschließend keinen Ort auswählst.</li>
 </ul>
 <p>
-Die Koordinaten bzw. der Ortsname werden zum Abruf der Wetter- und Klimadaten an Open-Meteo
-übermittelt. Wir speichern deinen Standort nicht auf eigenen Servern. Lokal gespeichert
+Für Wetter und Klima sendet BeetPlaner Koordinaten an Open-Meteo. Die Versionen 1.0.0 und 1.0.2 verwenden die gespeicherten Werte ohne zusätzliche Rundung. Version 2.0 rundet die Koordinaten vor dem Versand auf zwei Nachkommastellen. Das gilt auch für Standorte aus der Vorgängerversion. Wir speichern deinen Standort nicht auf eigenen Servern. Lokal gespeichert
 werden die Koordinaten, der Ortsname und daraus abgeleitete Werte (zum Beispiel die
 Klima-Anpassung). Du kannst den Standort jederzeit in den Einstellungen der App löschen.
 </p>
-<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung, durch
-Festlegen eines Standorts bzw. Erteilung der Standortberechtigung).</p>
+<p>Ab Version 2.0 fragt die App für jede Ortssuche einzeln nach deiner Einwilligung. Bereits gesendete Anfragen lassen sich nicht zurückholen. Für wiederkehrende Wetter-, Frost- und Klimaabfragen fragt die App gesondert nach. Ein aus 1.x übernommener Ort bleibt gespeichert. Die Abfragen pausieren, bis du sie aktivierst. Du kannst sie jederzeit unter „Einstellungen“ → „Wetter und Klima“ wieder ausschalten.</p>
+<p>Wenn du „Wetter und Klima“ ausschaltest, bleibt dein Ort gespeichert. BeetPlaner löscht die gespeicherte Frostvorhersage und die Klimaanpassung. Bereits gesendete Anfragen an Open-Meteo lassen sich nicht zurückholen. Solange die Funktion ausgeschaltet ist, zeigt die App später eintreffende Wetterdaten nicht an und speichert sie auch nicht. Du kannst deinen Garten auch ohne diese Dienste planen.</p>
+<p>In 2.0 ermittelt die App den Gerätestandort auf Wunsch einmalig. Die Android-Berechtigung allein löst keine Wetterabfragen aus. Wenn du sie später entziehst, bleibt ein bereits gespeicherter Ort erhalten. Schalte für diesen Ort „Wetter und Klima“ aus oder lösche ihn in der App. In 1.x beendest du die Abfragen, indem du den Ort löschst. Dabei können Koordinaten im lokalen Klimaspeicher zurückbleiben. Beim Öffnen der Datenbank in 2.0 entfernt die App diese Zwischendaten, wenn kein vollständiges Koordinatenpaar für den Standort mehr gespeichert ist.</p>
+<p><strong>Rechtsgrundlage in 2.0</strong> · Für die optionale Standortbestimmung, die einzelne Suche und die wiederkehrenden Abrufe stützen wir uns jeweils auf deine Einwilligung nach Art. 6 Abs. 1 Buchst. a DSGVO. Ohne Freigabe entfällt die jeweilige Funktion. Eine gesetzliche oder vertragliche Pflicht zur Angabe besteht nicht.</p>
 
 <h3>3.3 Absturzberichte (Crashlytics)</h3>
 <p>
-Zur Verbesserung der Stabilität kann die App <strong>Firebase Crashlytics</strong> (Google)
-nutzen. Absturzberichte werden <strong>nur erhoben, wenn du dem ausdrücklich zustimmst</strong>
-(Abfrage beim ersten Start; jederzeit änderbar in den Einstellungen unter „Absturzberichte
-senden"). Ohne deine Zustimmung werden keine Absturzdaten übertragen. Bei einem Absturz
-werden technische Daten erhoben, u. a. Gerätemodell, Betriebssystem-Version, Zeitpunkt des
-Absturzes und ein anonymer Installations-Identifier sowie der technische Fehler-Stacktrace.
-Diese Daten enthalten keine von dir eingegebenen Gartendaten.
+In den Versionen 1.0.0 und 1.0.2 startet die App Firebase beim Öffnen, auch ohne Zustimmung zum Versand von Absturzberichten. Solange die automatische Erfassung ausgeschaltet ist, kann Crashlytics auf deinem Gerät eine lokale Ersatzkennung anlegen. In diesen Versionen können Absturzberichte bereits vor deiner Zustimmung vorübergehend auf deinem Gerät gespeichert werden.</p>
+<p>In Version 2.0 startet BeetPlaner Firebase für die Absturzdiagnose erst, wenn du zugestimmt hast. Nach einem Update von Version 1.x bleiben Absturzberichte ausgeschaltet, bis du sie in den Einstellungen erneut erlaubst. Wenn du zustimmst, sendet BeetPlaner zur Fehlerbehebung Absturzberichte und Diagnosedaten an Google Firebase Crashlytics. Dazu können Gerätemodell, Betriebssystem, Zeitpunkt des Absturzes, Fehlerdetails, Aufrufliste, Installationskennungen und der Beginn einer App-Sitzung gehören. Du kannst die App ohne Zustimmung nutzen und deine Zustimmung in den Einstellungen widerrufen. BeetPlaner beendet dann die Weiterleitung von Flutter-Fehlern. Die automatische Erfassung durch das Android-Modul von Crashlytics wird laut Google beim nächsten App-Start abgeschaltet.
 </p>
-<p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. a DSGVO (Einwilligung) sowie
-die nationalen Vorschriften zur Umsetzung von Art. 5 Abs. 3 der Richtlinie 2002/58/EG
-(in Deutschland § 25 Abs. 1 TDDDG) für den Zugriff auf den Installations-Identifier. Du kannst deine
-Einwilligung jederzeit mit Wirkung für die Zukunft in den Einstellungen widerrufen.</p>
+<p>Zur Beurteilung der App-Stabilität erfasst Firebase Sessions unter anderem den Zeitpunkt, zu dem eine neue Sitzung im Vordergrund beginnt, die Art der Netzwerkverbindung sowie Angaben zu App-Version, Betriebssystem und Gerätemodell. Auch bei einer Sitzung ohne Absturz können eine Sitzungskennung, die Firebase-Installations-ID und ein zeitlich begrenzter Nachweis für diese Installation an Google gehen. Wenn du die Diagnose ausschaltest, können Berichte und Sitzungsdaten, die bereits auf den Versand warten, noch übertragen werden.</p>
+<p><strong>Rechtsgrundlage in 2.0</strong> · Die freiwillige Diagnose einschließlich der Sitzungsdaten beruht auf deiner Einwilligung nach Art. 6 Abs. 1 Buchst. a DSGVO. Sie umfasst auch das Speichern und Auslesen der Diagnosekennungen auf deinem Gerät nach den nationalen Vorschriften zu Art. 5 Abs. 3 der Richtlinie 2002/58/EG. Bei Ablehnung bleibt die Gartenplanung vollständig verfügbar.</p>
 
 <h2>4. Empfänger / Drittanbieter</h2>
 
@@ -104,35 +100,45 @@ Einwilligung jederzeit mit Wirkung für die Zukunft in den Einstellungen widerru
 Wetter-, Klima- und Geocoding-Daten werden von <strong>Open-Meteo</strong> bezogen
 (<code>api.open-meteo.com</code>, <code>archive-api.open-meteo.com</code>,
 <code>geocoding-api.open-meteo.com</code>). Dabei
-werden Koordinaten bzw. ein Ortsname übermittelt. Open-Meteo ist ein in der EU
-ansässiger Dienst und benötigt keine Registrierung/keinen API-Schlüssel. Datenschutz:
+werden je nach Anfrage Koordinaten oder der Suchtext und die App-Sprache übertragen. OpenMeteo GmbH erhält auch deine IP-Adresse und ist laut eigener Erklärung für die dort beschriebenen Verarbeitungen eigenständig verantwortlich. Eine Registrierung ist nicht erforderlich. Weitere Informationen
+
 <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a>.
 </p>
 
+<p>OpenMeteo GmbH hat ihren Sitz in Bürglen in der Schweiz. Für Übermittlungen in die Schweiz gilt der Angemessenheitsbeschluss der Europäischen Kommission.</p>
+
 <h3>4.2 Google Firebase Crashlytics</h3>
-<p>
-Anbieter: Google Ireland Limited bzw. Google LLC. Eine Übermittlung in die USA kann
-stattfinden; Google stützt sich hierfür auf geeignete Garantien (EU-Standardvertragsklauseln
-bzw. EU-US Data Privacy Framework). Weitere Informationen:
-<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.
-</p>
+<p>Google verarbeitet diese Daten in unserem Auftrag zur Fehlerbehebung und Stabilitätsanalyse. Wenn du Absturzberichte ausschaltest, bleiben bereits übermittelte Berichte zunächst bei Google gespeichert (siehe Abschnitt 6). Wir exportieren die Crashlytics-Daten von BeetPlaner derzeit weder nach BigQuery noch nach Cloud Logging.</p>
+<p>Unser Vertragspartner ist Google Ireland Limited in Dublin. Google und seine Unterauftragnehmer können Daten auch außerhalb des Europäischen Wirtschaftsraums verarbeiten, unter anderem in den USA. Für teilnehmende US-Unternehmen wie Google LLC gilt der Angemessenheitsbeschluss zum EU-US Data Privacy Framework. Wo kein Angemessenheitsbeschluss oder anderer anwendbarer Übermittlungsmechanismus greift, sehen die Firebase-Bedingungen EU-Standardvertragsklauseln vor. Eine Kopie der geltenden Garantien kannst du über die Kontaktadresse in Abschnitt 1 anfordern.</p>
+<p><a href="https://firebase.google.com/terms/crashlytics">Vertragsbedingungen</a> · <a href="https://firebase.google.com/terms/data-processing-terms">Datentransfer und Garantien</a> · <a href="https://firebase.google.com/support/privacy">Datenschutz bei Firebase</a></p>
+
+<p><a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en">Angemessenheitsbeschlüsse der EU</a> · <a href="https://policies.google.com/privacy/frameworks">Datentransfers bei Google</a></p>
+<h3>4.3 GitHub Pages</h3>
+<p>Wenn du diese Seite öffnest, ruft dein Browser sie bei GitHub Pages ab. GitHub protokolliert die IP-Adresse für Sicherheitszwecke. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutz bei GitHub</a></p>
+
+<p>Unser berechtigtes Interesse ist es, diese Informationen sicher und öffentlich bereitzustellen (Art. 6 Abs. 1 Buchst. f DSGVO). Wir führen keine eigenen Zugriffsprotokolle. Für die Aufbewahrung der Sicherheitsprotokolle bei GitHub gelten die dort beschriebenen Kriterien.</p>
 
 <h2>5. Berechtigungen</h2>
 <table>
   <tr><th>Berechtigung</th><th>Zweck</th></tr>
   <tr><td>Ungefährer Standort</td><td>Optional, nur für die automatische Standortbestimmung</td></tr>
   <tr><td>Internet</td><td>Abruf von Wetter- und Klimadaten, Ortssuche und Übermittlung von Absturzberichten</td></tr>
+<tr><td>Netzwerkstatus</td><td>Verbindungsart für die Stabilitätsdiagnose</td></tr>
 </table>
 
 <h2>6. Speicherdauer</h2>
-<p>
-Lokale Gartendaten bleiben gespeichert, bis du sie in der App löschst oder die App
-deinstallierst. Eine Android-Sicherung in deinem Google-Konto verwaltest du selbst über die
-Android-Einstellungen. Absturzberichte werden von Google gemäß deren Aufbewahrungsfristen
-(i. d. R. bis zu 90 Tage) gespeichert.
-</p>
+<ul>
+<li><strong>Gerät</strong> · Gartendaten bleiben bis zum Löschen oder zur Deinstallation gespeichert. Sicherungen verwaltest du separat. In 2.0 legt die App keinen lokalen Suchverlauf an. Ein gespeicherter Ort bleibt auch nach Abschalten des Wetters erhalten, bis du ihn löschst oder ersetzt.</li>
+<li><strong>Open-Meteo</strong> · Serverprotokolle können Koordinaten enthalten und werden laut Anbieter nach 90 Tagen gelöscht. Ob Suchtexte darin stehen, gibt der Anbieter für den kostenlosen Dienst nicht an.</li>
+<li><strong>Absturzberichte</strong> · Nach 90 Tagen beginnt Crashlytics, die Aufruflisten bei Abstürzen und die zugehörigen Kennungen aus aktiven Systemen und Sicherungen zu löschen.</li>
+<li><strong>Sitzungsdaten</strong> · Laut Firebase-Support beginnt Google nach 90 Tagen mit dem Löschen der Sitzungsstarts und der zugehörigen Sitzungs- und Installationskennungen. Das gilt auch für Sitzungen ohne Absturz. Die vollständige Entfernung aus aktiven Systemen und Sicherungen kann ab Beginn der Löschung bis zu 180 Tage dauern. Für die daraus berechneten Stabilitätskennzahlen gibt es laut Support keine längere gesonderte Speicherung.</li>
+<li><strong>Firebase-Installations-ID</strong> · Bei einem Widerruf fordert BeetPlaner keine gesonderte Löschung der Kennung an. Firebase leitet diese derzeit nach 270 Tagen ohne Aktivität der App ein. Die Löschung der Kennung stößt auch die Entfernung zugeordneter einzelner Sitzungsereignisse an. Absturzberichte haben ihre eigene Frist. <a href="https://firebase.google.com/docs/projects/manage-installations">Informationen von Google zur Installations-ID</a></li>
+<li><strong>Wartende Diagnosedaten</strong> · Bei fehlender Verbindung kann Android Daten auf dem Gerät zwischenspeichern und später senden. Laut Firebase-Support können wir bereits an den Transportdienst übergebene Daten nicht zurückrufen. Der Dienst sieht eine Bereinigung nach sieben Tagen oder 16 fehlgeschlagenen Versandversuchen vor. Der genaue Zeitpunkt hängt von der Ausführung auf dem Gerät ab.</li>
+</ul>
 
 <h2>7. Deine Rechte</h2>
+<p><strong>Widerspruch bei berechtigtem Interesse</strong> · Aus Gründen, die sich aus deiner besonderen Situation ergeben, kannst du der Verarbeitung auf dieser Grundlage jederzeit über die Kontaktadresse in Abschnitt 1 widersprechen.</p>
+<p>Du kannst Einwilligungen jederzeit für die Zukunft widerrufen. Die Rechtmäßigkeit der bisherigen Verarbeitung auf Grundlage deiner Einwilligung bleibt unberührt. Für die folgenden Rechte gelten die jeweiligen gesetzlichen Voraussetzungen.</p>
 <p>
 Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der
 Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung zu
@@ -150,7 +156,7 @@ Für uns zuständig ist die kroatische Datenschutzbehörde Agencija za zaštitu 
 <h2>9. Änderungen</h2>
 <p>
 Wir können diese Datenschutzerklärung anpassen. Die jeweils aktuelle Fassung ist unter
-dieser URL abrufbar; das Datum oben weist die letzte Änderung aus.
+dieser URL abrufbar. Das Datum oben weist die letzte Änderung aus.
 </p>
 
 </section>
@@ -160,11 +166,13 @@ dieser URL abrufbar; das Datum oben weist die letzte Änderung aus.
 <!-- ============================ ENGLISH ============================ -->
 <section id="en" lang="en">
 <h1>Privacy Policy for BeetPlaner</h1>
-<p class="muted">Last updated: 24 November 2026</p>
+<p class="muted">Last updated 19 December 2026</p>
+<aside>Updating to 2.0 keeps your garden plans and saved location. The app asks again before enabling weather requests or crash reports. You can leave both off.</aside>
 
 <h2>1. Data controller</h2>
 <p>
-gruenerdaumen<br>
+Denis Terze<br>
+Developer name on Google Play · Grünerdaumen Studios<br>
 Email: <a href="mailto:denis.terze@gmail.com">denis.terze@gmail.com</a>
 </p>
 <p>This policy applies to the Android app <strong>BeetPlaner</strong> (“the app”).</p>
@@ -173,58 +181,49 @@ Email: <a href="mailto:denis.terze@gmail.com">denis.terze@gmail.com</a>
 <p>
 BeetPlaner helps you plan garden beds. Your garden data is stored
 <strong>locally on your device</strong>. We run no servers of our own and use no
-advertising, no tracking and no profiling analytics. We ourselves never receive your garden
-data. Data leaves your device only in the cases described below.
+advertising or advertising profiles. The following sections explain when the app sends data.
 </p>
 
 <h2>3. Data we process</h2>
 
+<p>The information about 2.0 applies to version 2.0.0 (version code 14), including the internal test. In the earlier test version 2.0.0-test.7, place search sends the text entered so far and the app language after brief pauses in typing. Weather, frost and climate requests use saved coordinates rounded to two decimal places without separate confirmation. Firebase may start before you make a choice.</p>
+
+<p>The notices for 1.x stated that the selected location and sending crash reports relied on your consent. Early search requests and local diagnostics could occur before you made your choice. Later consent does not apply retroactively. Earlier notices described identifiers as anonymous, but they can link events from the same installation. In 1.x you can avoid place search, delete your saved location and turn off crash reporting in Settings.</p>
+
 <h3>3.1 Locally stored data</h3>
-<p>
-Garden beds, plants, placements, calendar/task data and app settings are stored in a local
-database on your device. This data is not transmitted to us and is removed from the device
-when you uninstall the app.
-</p>
-<p>
-<strong>Android backup:</strong> If Android's backup is switched on for your device, Android
-backs up this database (including a stored location, see 3.2) to your own Google account, or
-transfers it when you move to a new device. You control this in the Android settings, where
-you can also switch the backup off and delete it. We have no access to this backup.
-</p>
+<p>Garden beds, plants, tasks, calendar data and settings are kept in a database on your device. In 2.0 the app also records whether you allowed weather requests and crash reports. You can change these choices independently.</p>
+<p><strong>Android backup</strong> · Depending on your device, backup service and settings, Android may back up the database, including your saved location and choices, or transfer it to a new device. Restoring a backup may also restore earlier settings. Check them after changing devices. You manage backups in Android. We cannot access them.</p>
+
+<p>We save your entries and settings locally so you can plan offline and resume where you left off. Where this involves personal data, our legitimate interest is to reliably provide these features at your request (Article 6(1)(f) GDPR). The optional services below have separate controls.</p>
 
 <h3>3.2 Location (optional, for weather, frost warnings and sowing times)</h3>
-<p>If you set a location, the app uses your approximate location for three things: the current
-weather, the frost forecast, and adjusting sowing and harvest times to your regional climate
+<p>When weather requests are enabled, the app uses your approximate location for current
+weather, frost forecasts and adjustments to sowing and harvest times based on your regional climate
 (for this, temperature values of past years are retrieved). You have two options:</p>
 <ul>
-  <li><strong>Automatic (GPS):</strong> With your consent, the app uses the approximate
+  <li><strong>Automatic:</strong> With your consent, the app uses the approximate
       location permission to obtain your coordinates. You can revoke this permission at any
       time in your system settings.</li>
-  <li><strong>Manual:</strong> You enter a place name, which is sent to Open-Meteo to look
-      up coordinates (see 4.1).</li>
+  <li><strong>Manual</strong> · Please enter only a place name. The request URL includes the search text and language. In version 2.0, BeetPlaner sends the search text and app language to Open-Meteo only after you tap “Search” or press the search key on your keyboard and then confirm with “Search once”. Versions 1.0.0 and 1.0.2 send the text entered so far and the app language when you pause typing. Open-Meteo uses them to find matching places. The request is sent even if you do not select a result.</li>
 </ul>
 <p>
-The coordinates or place name are sent to Open-Meteo to retrieve weather and climate data. We
+BeetPlaner sends coordinates to Open-Meteo for weather and climate data. Versions 1.0.0 and 1.0.2 use the stored values without further rounding. Version 2.0 rounds the coordinates to two decimal places before sending them, including for locations saved in the previous version. We
 do not store your location on any server of our own. The coordinates, the place name and values
 derived from them (for example the climate adjustment) are stored locally. You can delete the
 location at any time in the app settings.
 </p>
-<p><strong>Legal basis:</strong> Art. 6(1)(a) GDPR (consent, by setting a location or
-granting the location permission).</p>
+<p>From version 2.0, BeetPlaner asks for consent for each place search. Requests already sent cannot be recalled. The app asks separately for recurring weather, frost and climate requests. A location saved in 1.x is kept, with requests paused until you enable them. You can turn them off at any time under Settings → Weather and climate.</p>
+<p>When you turn off “Weather and climate”, BeetPlaner keeps your saved location and deletes the cached frost forecast and climate adjustment. Requests already sent to Open-Meteo cannot be recalled. While this feature is off, the app does not display or save weather data that arrives later. You can plan your garden without these services.</p>
+<p>In 2.0 the app obtains your device location once on request. Android permission alone does not enable weather requests. Revoking that permission does not remove a saved location. Turn off “Weather and climate” for that location or delete it in the app. In 1.x delete the location to stop requests. Coordinates may remain in the local climate cache. When opening the database, 2.0 removes this cache if the saved location no longer has a complete pair of coordinates.</p>
+<p><strong>Legal basis in 2.0</strong> · Optional location detection, each search and recurring requests each rely on your consent under Article 6(1)(a) GDPR. If you decline, the corresponding feature is unavailable. You have no legal or contractual obligation to provide the data.</p>
 
 <h3>3.3 Crash reports (Crashlytics)</h3>
 <p>
-To improve stability the app can use <strong>Firebase Crashlytics</strong> (Google). Crash
-reports are <strong>only collected if you explicitly opt in</strong> (asked on first start;
-changeable at any time in the settings under "Send crash reports"). Without your consent no
-crash data is transmitted. When a crash occurs, technical data is collected, including
-device model, OS version, crash timestamp, an anonymous installation identifier and the
-technical stack trace. This data does not include the garden data you enter.
+Versions 1.0.0 and 1.0.2 start Firebase when the app opens, even if you have not agreed to send crash reports. While automatic collection is off, Crashlytics may create a substitute ID locally on your device. In these versions, crash reports may be stored temporarily on your device even before you give consent.</p>
+<p>In version 2.0, BeetPlaner starts Firebase for crash diagnostics only after you give consent. After an update from version 1.x, crash reporting stays off until you give permission in Settings. With your consent, BeetPlaner sends crash reports and diagnostics to Google Firebase Crashlytics to help fix errors. These may include your device model, operating system, time of the crash, error details, stack trace, installation IDs and the time an app session starts. You can use the app without consenting and withdraw consent in Settings. BeetPlaner then stops forwarding Flutter errors. According to Google, the Android Crashlytics module disables automatic collection the next time the app starts.
 </p>
-<p><strong>Legal basis:</strong> Art. 6(1)(a) GDPR (consent), and the national rules
-implementing Art. 5(3) of Directive 2002/58/EC (in Germany § 25(1) TDDDG) for accessing the
-installation identifier. You can withdraw your consent at any time
-with effect for the future in the settings.</p>
+<p>To measure app stability, Firebase Sessions collects information such as when a new foreground session starts, network connection type, app version, operating system and device model. Even if the app does not crash, Google may receive a session identifier, the Firebase installation ID and a temporary token that verifies the installation. Reports and session data already queued for delivery may still be sent after you turn off diagnostics.</p>
+<p><strong>Legal basis in 2.0</strong> · Optional diagnostics, including session data, rely on your consent under Article 6(1)(a) GDPR. Consent also covers storing and reading diagnostic identifiers on your device under national rules implementing Article 5(3) of Directive 2002/58/EC. If you decline, you can still use all garden planning features.</p>
 
 <h2>4. Recipients / third parties</h2>
 
@@ -233,34 +232,45 @@ with effect for the future in the settings.</p>
 Weather, climate and geocoding data are obtained from <strong>Open-Meteo</strong>
 (<code>api.open-meteo.com</code>, <code>archive-api.open-meteo.com</code>,
 <code>geocoding-api.open-meteo.com</code>), transmitting
-coordinates or a place name. Open-Meteo is an EU-based service and requires no
-registration/API key. Terms:
+either coordinates or your search text and app language. OpenMeteo GmbH also receives your IP address and states that it acts as an independent controller for the processing described in its notice. No registration is required. See
+
 <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a>.
 </p>
 
+<p>OpenMeteo GmbH is based in Bürglen, Switzerland. Transfers to Switzerland are covered by the European Commission’s adequacy decision.</p>
+
 <h3>4.2 Google Firebase Crashlytics</h3>
-<p>
-Provider: Google Ireland Limited / Google LLC. A transfer to the USA may occur; Google
-relies on appropriate safeguards (EU Standard Contractual Clauses / EU-US Data Privacy
-Framework). More information:
-<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.
-</p>
+<p>Google processes this data on our behalf to diagnose errors and assess app stability. Turning off crash reporting does not immediately delete reports already sent to Google (see section 6). We currently do not export BeetPlaner’s Crashlytics data to BigQuery or Cloud Logging.</p>
+<p>Our contracting party is Google Ireland Limited in Dublin. Google and its subprocessors may process data outside the European Economic Area, including in the US. The EU–US Data Privacy Framework adequacy decision covers participating US companies such as Google LLC. Where no adequacy decision or other applicable transfer mechanism covers a transfer, the Firebase terms provide for EU standard contractual clauses. You can request a copy of the applicable safeguards using the contact in section 1.</p>
+<p><a href="https://firebase.google.com/terms/crashlytics">Terms of service</a> · <a href="https://firebase.google.com/terms/data-processing-terms">Data transfers and safeguards</a> · <a href="https://firebase.google.com/support/privacy">Firebase privacy</a></p>
+
+<p><a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en">EU adequacy decisions</a> · <a href="https://policies.google.com/privacy/frameworks">Google transfer mechanisms</a></p>
+<h3>4.3 GitHub Pages</h3>
+<p>When you open this page, your browser requests it from GitHub Pages. GitHub logs your IP address for security purposes. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a></p>
+
+<p>Our legitimate interest is to make this information securely available to the public (Article 6(1)(f) GDPR). We keep no access logs of our own. GitHub’s privacy statement describes the criteria for retaining its security logs.</p>
 
 <h2>5. Permissions</h2>
 <table>
   <tr><th>Permission</th><th>Purpose</th></tr>
   <tr><td>Approximate location</td><td>Optional, only for automatic location detection</td></tr>
   <tr><td>Internet</td><td>Fetching weather and climate data, place search and sending crash reports</td></tr>
+<tr><td>Network state</td><td>Connection type for stability diagnostics</td></tr>
 </table>
 
 <h2>6. Retention</h2>
-<p>
-Local garden data is kept until you delete it in the app or uninstall the app. You manage an
-Android backup in your Google account yourself via the Android settings. Crash
-reports are retained by Google according to their retention periods (typically up to 90 days).
-</p>
+<ul>
+<li><strong>Device</strong> · Garden data stays on your device until you delete it or uninstall the app. Manage backups separately. In 2.0 the app keeps no local search history. Turning off weather leaves a saved location in place until you delete or replace it.</li>
+<li><strong>Open-Meteo</strong> · According to the provider, server logs may contain coordinates and are deleted after 90 days. The provider does not specify whether logs for the free service include search text.</li>
+<li><strong>Crash reports</strong> · After 90 days, Crashlytics starts deleting crash stack traces and associated identifiers from live systems and backups.</li>
+<li><strong>Session data</strong> · According to Firebase Support, Google begins deleting session start events and their associated session and installation IDs after 90 days. This includes sessions without crashes. Full removal from live systems and backups can take up to 180 days from the start of deletion. Support reports no separate longer retention for the resulting stability metrics.</li>
+<li><strong>Firebase installation ID</strong> · Withdrawing consent does not make BeetPlaner request separate deletion of the ID. Firebase currently initiates deletion after 270 days of app inactivity. Deleting the ID also triggers removal of associated standalone session events. Crash reports have their own retention period. <a href="https://firebase.google.com/docs/projects/manage-installations">Google’s guide to installation IDs</a></li>
+<li><strong>Queued diagnostics</strong> · When offline, Android can store data temporarily on your device and send it later. According to Firebase Support, we cannot recall data already passed to the transport service. The service provides for cleanup after seven days or 16 failed upload attempts. Timing depends on when it runs on your device.</li>
+</ul>
 
 <h2>7. Your rights</h2>
+<p><strong>Right to object to processing based on legitimate interests</strong> · You can object at any time on grounds relating to your particular situation using the contact details in section 1.</p>
+<p>You may withdraw consent at any time. Withdrawal does not affect the lawfulness of processing based on consent before withdrawal. The following rights apply subject to their legal conditions.</p>
 <p>
 Under the GDPR you have the right to access, rectification, erasure, restriction of
 processing, data portability and objection, as well as the right to withdraw consent. You
@@ -276,7 +286,7 @@ zaštitu osobnih podataka (AZOP), <a href="https://azop.hr">https://azop.hr</a>.
 
 <h2>9. Changes</h2>
 <p>
-We may update this privacy policy. The current version is always available at this URL; the
+We may update this privacy policy. The current version is always available at this URL. The
 date at the top indicates the last change.
 </p>
 
@@ -287,11 +297,13 @@ date at the top indicates the last change.
 <!-- ============================ HRVATSKI ============================ -->
 <section id="hr" lang="hr">
 <h1>Pravila o privatnosti za BeetPlaner</h1>
-<p class="muted">Zadnja izmjena: 24. studenoga 2026.</p>
+<p class="muted">Ažurirano 19. prosinca 2026.</p>
+<aside>Nakon ažuriranja na verziju 2.0 zadržavate planove vrta i spremljenu lokaciju. Aplikacija ponovno traži vašu privolu prije nego što uključi vremenske upite ili slanje izvješća o padovima. Obje funkcije mogu ostati isključene.</aside>
 
 <h2>1. Voditelj obrade</h2>
 <p>
-gruenerdaumen<br>
+Denis Terze<br>
+Naziv razvojnog programera na Google Playu · Grünerdaumen Studios<br>
 E-pošta: <a href="mailto:denis.terze@gmail.com">denis.terze@gmail.com</a>
 </p>
 <p>Ova pravila vrijede za Android aplikaciju <strong>BeetPlaner</strong> („aplikacija”).</p>
@@ -299,63 +311,50 @@ E-pošta: <a href="mailto:denis.terze@gmail.com">denis.terze@gmail.com</a>
 <h2>2. Pregled</h2>
 <p>
 BeetPlaner je aplikacija za planiranje vrtnih gredica. Podaci o vašem vrtu spremaju se
-<strong>lokalno na vašem uređaju</strong>. Nemamo vlastite poslužitelje, ne koristimo oglase,
-praćenje ni analitičke alate za izradu profila. Mi sami nikada ne primamo podatke o vašem
-vrtu. Podaci napuštaju vaš uređaj samo u slučajevima opisanima u nastavku.
+<strong>lokalno na vašem uređaju</strong>. Nemamo vlastite poslužitelje, ne prikazujemo oglase i ne izrađujemo oglasne profile. U nastavku objašnjavamo kada aplikacija šalje podatke.
 </p>
 
 <h2>3. Koje podatke obrađujemo</h2>
 
-<h3>3.1 Lokalno spremljeni podaci</h3>
-<p>
-Gredice, biljke, raspored sadnje, podaci kalendara i zadataka te postavke aplikacije spremaju
-se u lokalnu bazu podataka na vašem uređaju. Ti se podaci ne prenose nama. Deinstalacijom
-aplikacije brišu se s uređaja.
-</p>
-<p>
-<strong>Sigurnosna kopija sustava Android:</strong> Ako je na vašem uređaju uključena
-sigurnosna kopija sustava Android, Android tu bazu podataka (uključujući spremljenu lokaciju,
-vidi 3.2) sprema na vaš vlastiti Google račun ili je prenosi pri prelasku na novi uređaj.
-Time upravljate u postavkama sustava Android, gdje sigurnosnu kopiju možete isključiti i
-izbrisati. Mi nemamo pristup toj sigurnosnoj kopiji.
-</p>
+<p>Podaci o verziji 2.0 odnose se na verziju 2.0.0 (kôd verzije 14), uključujući interno testiranje. U prethodnoj testnoj verziji 2.0.0-test.7 pretraga mjesta šalje dotad upisani tekst i jezik aplikacije već pri kratkim stankama u tipkanju. Za upite o vremenu, mrazu i klimi koriste se spremljene koordinate zaokružene na dvije decimale bez zasebne potvrde. Firebase se može pokrenuti prije vaše odluke.</p>
 
-<h3>3.2 Lokacija (neobavezno; za vrijeme, upozorenja na mraz i vrijeme sjetve)</h3>
+<p>U obavijestima za verzije 1.x kao osnova za upotrebu odabrane lokacije i slanje izvješća o padovima navedena je vaša privola. Prvi upiti za pretragu i lokalna dijagnostika mogli su se pokrenuti prije vaše odluke. Naknadna privola ne vrijedi unatrag. U ranijim su obavijestima identifikatori opisani kao anonimni, ali mogu povezati događaje iz iste instalacije. U verzijama 1.x možete izbjegavati pretragu mjesta, izbrisati spremljenu lokaciju i u postavkama isključiti slanje izvješća o padovima.</p>
+
+<h3>3.1 Lokalno spremljeni podaci</h3>
+<p>Gredice, biljke, zadaci, kalendar i postavke spremaju se u bazu podataka na vašem uređaju. U verziji 2.0 aplikacija ondje bilježi i jeste li dopustili upite o vremenu i slanje izvješća o padovima. Svaku odluku možete promijeniti zasebno.</p>
+<p><strong>Sigurnosna kopija sustava Android</strong> · Ovisno o uređaju, usluzi izrade sigurnosnih kopija i postavkama, Android može izraditi sigurnosnu kopiju baze podataka, uključujući lokaciju i vaše odluke, ili je prenijeti na novi uređaj. Obnavljanjem podataka mogu se vratiti i ranije postavke. Provjerite ih nakon promjene uređaja. Sigurnosnim kopijama upravljate u sustavu Android. Mi im ne možemo pristupiti.</p>
+
+<p>Vaše unose i postavke spremamo lokalno kako biste vrt mogli planirati bez internetske veze i nastaviti s radom nakon zatvaranja aplikacije. Ako pritom obrađujemo osobne podatke, naš je legitimni interes pouzdano pružanje tih funkcija na vaš zahtjev (članak 6. stavak 1. točka (f) Opće uredbe o zaštiti podataka). O neobaveznim uslugama u nastavku odlučujete zasebno.</p>
+
+<h3>3.2 Lokacija (neobavezno, za vrijeme, upozorenja na mraz i vrijeme sjetve)</h3>
 <p>
-Ako odredite lokaciju, aplikacija koristi vašu približnu lokaciju za tri stvari: trenutno
+Kad su vremenski upiti uključeni, aplikacija koristi vašu približnu lokaciju za trenutačno
 vrijeme, prognozu mraza i prilagodbu vremena sjetve i berbe klimi vašeg kraja (za to se
 dohvaćaju temperaturne vrijednosti proteklih godina). Imate dvije mogućnosti:
 </p>
 <ul>
-  <li><strong>Automatski (GPS):</strong> Uz vašu privolu aplikacija putem dopuštenja za
+  <li><strong>Automatski:</strong> Uz vašu privolu aplikacija putem dopuštenja za
       približnu lokaciju utvrđuje vaše koordinate. Dopuštenje možete u svakom trenutku
       povući u postavkama sustava.</li>
-  <li><strong>Ručno:</strong> Upisujete naziv mjesta; on se šalje servisu Open-Meteo radi
-      utvrđivanja koordinata (vidi 4.1).</li>
+  <li><strong>Ručno</strong> · Upišite samo naziv mjesta. Adresa zahtjeva (URL) sadrži tekst pretrage i jezik. U verziji 2.0 BeetPlaner šalje tekst pretrage i jezik aplikacije servisu Open-Meteo tek nakon što pritisnete „Traži” ili tipku za pretraživanje na tipkovnici i potvrdite odabirom „Pretraži jednom”. Verzije 1.0.0 i 1.0.2 šalju dotad upisani tekst i jezik aplikacije već pri kratkim stankama u tipkanju. Open-Meteo na temelju tih podataka pronalazi odgovarajuća mjesta. Upit se šalje čak i ako ne odaberete nijedno mjesto.</li>
 </ul>
 <p>
-Koordinate odnosno naziv mjesta šalju se servisu Open-Meteo radi dohvaćanja vremenskih i
-klimatskih podataka. Vašu lokaciju ne spremamo na vlastitim poslužiteljima. Lokalno se
+Za dohvat vremenskih i klimatskih podataka BeetPlaner šalje koordinate servisu Open-Meteo. Verzije 1.0.0 i 1.0.2 koriste spremljene vrijednosti bez dodatnog zaokruživanja. Verzija 2.0 prije slanja zaokružuje koordinate na dvije decimale. To vrijedi i za lokacije spremljene u prethodnoj verziji. Vašu lokaciju ne spremamo na vlastitim poslužiteljima. Lokalno se
 spremaju koordinate, naziv mjesta i iz njih izvedene vrijednosti (primjerice klimatska
 prilagodba). Lokaciju možete u svakom trenutku izbrisati u postavkama aplikacije.
 </p>
-<p><strong>Pravna osnova:</strong> čl. 6. st. 1. t. (a) Opće uredbe o zaštiti podataka (privola,
-određivanjem lokacije odnosno davanjem dopuštenja za lokaciju).</p>
+<p>Od verzije 2.0 aplikacija traži privolu za svaku pretragu mjesta. Već poslani zahtjev ne može se povući. Za ponavljajuće upite o vremenu, mrazu i klimi aplikacija traži zasebnu privolu. Lokacija iz verzije 1.x ostaje spremljena, a upiti su isključeni dok ih ne uključite. Možete ih u svakom trenutku isključiti u postavkama pod „Vrijeme i klima“.</p>
+<p>Kad isključite opciju „Vrijeme i klima“, lokacija ostaje spremljena. BeetPlaner briše spremljenu prognozu mraza i klimatsku prilagodbu. Zahtjeve koji su već poslani servisu Open-Meteo nije moguće povući. Dok je ta opcija isključena, aplikacija ne prikazuje niti sprema naknadno pristigle vremenske podatke. Vrt možete planirati i bez tih usluga.</p>
+<p>U verziji 2.0 aplikacija na vaš zahtjev jednokratno određuje lokaciju uređaja. Dopuštenje u sustavu Android samo po sebi ne uključuje upite o vremenu. Ako opozovete dopuštenje, spremljena lokacija ostaje u aplikaciji. Isključite „Vrijeme i klima“ ili izbrišite lokaciju u aplikaciji. U verziji 1.x upite zaustavljate brisanjem lokacije. Koordinate mogu ostati u lokalnoj predmemoriji klimatskih podataka. Pri otvaranju baze podataka verzija 2.0 briše te privremene podatke ako više nema potpunog para koordinata spremljene lokacije.</p>
+<p><strong>Pravna osnova u verziji 2.0</strong> · Za neobavezno određivanje lokacije, svaku pretragu i ponavljajuće upite zasebno tražimo vašu privolu prema članku 6. stavku 1. točki (a) Opće uredbe o zaštiti podataka. Ako odbijete, odgovarajuća funkcija neće biti dostupna. Nemate zakonsku ni ugovornu obvezu dati te podatke.</p>
 
 <h3>3.3 Izvješća o padovima (Crashlytics)</h3>
 <p>
-Radi veće stabilnosti aplikacija može koristiti <strong>Firebase Crashlytics</strong> (Google).
-Izvješća o padovima prikupljaju se <strong>samo ako na to izričito pristanete</strong> (upit
-pri prvom pokretanju; u svakom trenutku možete to promijeniti u postavkama pod „Slati
-izvješća o padovima”). Bez vaše privole ne prenose se nikakvi podaci o padovima. Pri padu
-aplikacije prikupljaju se tehnički podaci, među ostalim model uređaja, verzija operativnog
-sustava, vrijeme pada, anonimni identifikator instalacije i tehnički zapis pogreške
-(stack trace). Ti podaci ne sadrže podatke o vrtu koje ste unijeli.
+Verzije 1.0.0 i 1.0.2 pokreću Firebase pri otvaranju aplikacije čak i ako niste pristali na slanje izvješća o padovima. Dok je automatsko prikupljanje isključeno, Crashlytics može na vašem uređaju izraditi lokalni zamjenski identifikator. U tim se verzijama izvješća o padovima aplikacije mogu privremeno spremiti na vaš uređaj i prije nego što date privolu.</p>
+<p>U verziji 2.0 BeetPlaner pokreće Firebase radi dijagnostike padova aplikacije tek nakon što date privolu. Nakon ažuriranja s verzije 1.x slanje izvješća o padovima ostaje isključeno dok ga ne dopustite u postavkama. Uz vašu privolu BeetPlaner šalje izvješća o padovima i dijagnostičke podatke servisu Google Firebase Crashlytics radi ispravljanja pogrešaka. Ti podaci mogu uključivati model uređaja, operacijski sustav, vrijeme pada aplikacije, pojedinosti o pogrešci, slijed poziva, identifikatore instalacije i vrijeme početka sesije. Aplikaciju možete koristiti i bez privole. Privolu možete povući u postavkama. BeetPlaner tada prestaje prosljeđivati pogreške iz sustava Flutter. Prema Googleovim informacijama, modul Crashlytics za Android isključuje automatsko prikupljanje podataka pri sljedećem pokretanju aplikacije.
 </p>
-<p><strong>Pravna osnova:</strong> čl. 6. st. 1. t. (a) Opće uredbe o zaštiti podataka (privola)
-te nacionalni propisi kojima se provodi čl. 5. st. 3. Direktive 2002/58/EZ za pristup
-identifikatoru instalacije. Privolu možete u svakom trenutku povući u postavkama, s učinkom
-za ubuduće.</p>
+<p>Radi procjene stabilnosti aplikacije Firebase Sessions prikuplja podatke kao što su vrijeme početka nove sesije u prvom planu, vrsta mrežne veze, verzija aplikacije, operacijski sustav i model uređaja. Čak i kad se aplikacija ne sruši, Google može primiti identifikator sesije, identifikator instalacije Firebasea i privremeni token za potvrdu instalacije. Nakon što isključite dijagnostiku, izvješća i podaci o sesijama koji već čekaju na slanje mogu se još uvijek poslati.</p>
+<p><strong>Pravna osnova u verziji 2.0</strong> · Neobavezna dijagnostika, uključujući podatke o sesijama, temelji se na vašoj privoli prema članku 6. stavku 1. točki (a) Opće uredbe o zaštiti podataka. Privola obuhvaća i pohranu i čitanje dijagnostičkih identifikatora na uređaju prema nacionalnim propisima kojima se provodi članak 5. stavak 3. Direktive 2002/58/EZ. Ako odbijete, i dalje možete koristiti sve funkcije planiranja vrta.</p>
 
 <h2>4. Primatelji / treće strane</h2>
 
@@ -364,35 +363,45 @@ za ubuduće.</p>
 Vremenski i klimatski podaci te pretraživanje mjesta dolaze od servisa
 <strong>Open-Meteo</strong> (<code>api.open-meteo.com</code>,
 <code>archive-api.open-meteo.com</code>, <code>geocoding-api.open-meteo.com</code>). Pritom se
-prenose koordinate odnosno naziv mjesta. Open-Meteo je servis sa sjedištem u EU-u i ne
-zahtijeva registraciju ni API ključ. Uvjeti:
+prenose koordinate ili tekst pretrage i jezik aplikacije. OpenMeteo GmbH prima i vašu IP adresu te navodi da je samostalni voditelj obrade za postupke opisane u svojoj obavijesti. Registracija nije potrebna. Više informacija na stranici
+
 <a href="https://open-meteo.com/en/terms">https://open-meteo.com/en/terms</a>.
 </p>
 
+<p>Sjedište društva OpenMeteo GmbH nalazi se u Bürglenu u Švicarskoj. Na prijenose u Švicarsku primjenjuje se odluka Europske komisije o primjerenosti.</p>
+
 <h3>4.2 Google Firebase Crashlytics</h3>
-<p>
-Pružatelj: Google Ireland Limited odnosno Google LLC. Moguć je prijenos podataka u SAD;
-Google se pritom oslanja na odgovarajuće zaštitne mjere (standardne ugovorne klauzule EU-a
-odnosno Okvir za privatnost podataka EU-a i SAD-a). Više informacija:
-<a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.
-</p>
+<p>Google u naše ime obrađuje te podatke radi otklanjanja pogrešaka i analize stabilnosti aplikacije. Ako isključite izvješća o padovima, izvješća već poslana Googleu neće se odmah izbrisati (vidi odjeljak 6). Podatke iz usluge Crashlytics za BeetPlaner trenutačno ne izvozimo u BigQuery ni u Cloud Logging.</p>
+<p>Naš je ugovorni partner Google Ireland Limited iz Dublina. Google i njegovi podizvršitelji obrade mogu obrađivati podatke i izvan Europskoga gospodarskog prostora, uključujući SAD. Odluka o primjerenosti okvira EU-a i SAD-a za zaštitu podataka obuhvaća američka društva koja sudjeluju u tom okviru, među njima Google LLC. Kad nema odluke o primjerenosti ni drugog primjenjivog mehanizma prijenosa, uvjeti Firebasea predviđaju standardne ugovorne klauzule EU-a. Presliku primjenjivih zaštitnih mjera možete zatražiti na adresi iz odjeljka 1.</p>
+<p><a href="https://firebase.google.com/terms/crashlytics">Uvjeti korištenja</a> · <a href="https://firebase.google.com/terms/data-processing-terms">Prijenosi podataka i zaštitne mjere</a> · <a href="https://firebase.google.com/support/privacy">Privatnost u Firebaseu</a></p>
+
+<p><a href="https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en">Odluke EU-a o primjerenosti</a> · <a href="https://policies.google.com/privacy/frameworks">Googleovi mehanizmi prijenosa</a></p>
+<h3>4.3 GitHub Pages</h3>
+<p>Kad otvorite ovu stranicu, vaš je preglednik dohvaća putem usluge GitHub Pages. GitHub bilježi vašu IP adresu u sigurnosne svrhe. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubova izjava o privatnosti</a></p>
+
+<p>Naš je legitimni interes sigurno pružanje ovih informacija javnosti (članak 6. stavak 1. točka (f) Opće uredbe o zaštiti podataka). Ne vodimo vlastite zapise o pristupu. GitHub u svojoj izjavi o privatnosti opisuje kriterije za čuvanje sigurnosnih zapisa.</p>
 
 <h2>5. Dopuštenja</h2>
 <table>
   <tr><th>Dopuštenje</th><th>Svrha</th></tr>
   <tr><td>Približna lokacija</td><td>Neobavezno, samo za automatsko određivanje lokacije</td></tr>
   <tr><td>Internet</td><td>Dohvaćanje vremenskih i klimatskih podataka, pretraživanje mjesta i slanje izvješća o padovima</td></tr>
+<tr><td>Stanje mreže</td><td>Vrsta veze za analizu stabilnosti</td></tr>
 </table>
 
 <h2>6. Razdoblje čuvanja</h2>
-<p>
-Lokalni podaci o vrtu ostaju spremljeni dok ih ne izbrišete u aplikaciji ili dok ne
-deinstalirate aplikaciju. Sigurnosnom kopijom sustava Android na svojem Google računu
-upravljate sami u postavkama sustava Android. Izvješća o padovima Google čuva prema svojim
-rokovima čuvanja (u pravilu do 90 dana).
-</p>
+<ul>
+<li><strong>Uređaj</strong> · Podaci o vrtu ostaju na uređaju dok ih ne izbrišete ili deinstalirate aplikaciju. Sigurnosnim kopijama upravljate zasebno. U verziji 2.0 aplikacija ne sprema lokalnu povijest pretraga. Ako isključite vremenske podatke, lokacija ostaje spremljena dok je ne izbrišete ili zamijenite.</li>
+<li><strong>Open-Meteo</strong> · Prema navodima pružatelja usluge, zapisi poslužitelja mogu sadržavati koordinate i brišu se nakon 90 dana. Za besplatnu uslugu nije navedeno sadrže li zapisi tekst pretrage.</li>
+<li><strong>Izvješća o padovima</strong> · Nakon 90 dana Crashlytics počinje brisati slijedove poziva pri padu aplikacije i povezane identifikatore iz aktivnih sustava i sigurnosnih kopija.</li>
+<li><strong>Podaci o sesijama</strong> · Prema informacijama podrške za Firebase, Google nakon 90 dana počinje brisati podatke o početku sesija i povezane identifikatore sesija i instalacija. To vrijedi i za sesije bez pada aplikacije. Potpuno uklanjanje iz aktivnih sustava i sigurnosnih kopija može trajati do 180 dana od početka brisanja. Prema informacijama podrške, izvedeni pokazatelji stabilnosti ne čuvaju se zasebno dulje od toga.</li>
+<li><strong>Identifikator instalacije Firebasea</strong> · Kad povučete privolu, BeetPlaner ne traži zasebno brisanje identifikatora. Firebase trenutačno pokreće brisanje nakon 270 dana neaktivnosti aplikacije. Brisanjem identifikatora pokreće se i uklanjanje povezanih zasebnih događaja sesija. Za izvješća o padovima vrijedi zaseban rok. <a href="https://firebase.google.com/docs/projects/manage-installations">Googleove informacije o identifikatoru instalacije</a></li>
+<li><strong>Dijagnostički podaci na čekanju</strong> · Kad nema internetske veze, Android može privremeno spremiti podatke na uređaj i poslati ih poslije. Prema informacijama podrške za Firebase, ne možemo povući podatke koji su već predani usluzi za prijenos. Predviđeno je čišćenje nakon sedam dana ili 16 neuspjelih pokušaja slanja. Točan trenutak ovisi o tome kada se usluga pokrene na uređaju.</li>
+</ul>
 
 <h2>7. Vaša prava</h2>
+<p><strong>Pravo na prigovor na obradu na temelju legitimnog interesa</strong> · Zbog svoje posebne situacije u svakom trenutku možete podnijeti prigovor putem kontakta iz odjeljka 1.</p>
+<p>Privolu možete povući u bilo kojem trenutku. Povlačenje ne utječe na zakonitost obrade na temelju privole prije njezina povlačenja. Sljedeća prava vrijede pod uvjetima propisanima zakonom.</p>
 <p>
 Prema Općoj uredbi o zaštiti podataka imate pravo na pristup, ispravak, brisanje,
 ograničenje obrade, prenosivost podataka i prigovor te pravo na povlačenje privole. Lokalne
@@ -409,7 +418,7 @@ prebivališta. Za nas je nadležna Agencija za zaštitu osobnih podataka (AZOP),
 <h2>9. Izmjene</h2>
 <p>
 Ova pravila o privatnosti možemo izmijeniti. Važeća verzija uvijek je dostupna na ovoj
-adresi; datum na vrhu pokazuje zadnju izmjenu.
+adresi. Datum na vrhu pokazuje zadnju izmjenu.
 </p>
 
 </section>
